@@ -1,0 +1,14 @@
+# Compiled class files
+bin/
+*.class
+
+# Eclipse specific files that shouldn't be tracked
+.metadata/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.loadpath
+.recommenders
